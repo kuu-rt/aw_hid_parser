@@ -28,8 +28,7 @@ def extract_hid_bytes(pcap_file):
         ):
             usb_fragment = all_fields.get("usb.data_fragment")
             if usb_fragment:
-                print("================================\n\n")
-                print("USB COMMAND BUFFER: " + usb_fragment.replace(":", "") + "\n")
+                print("\n---------------------------------------------")
+                print("USB COMMAND BUFFER: " + usb_fragment + "\n")
                 raw = bytes.fromhex(usb_fragment.replace(":", ""))
                 print(HID_REPORT.parse(raw))
-                print("================================\n\n")

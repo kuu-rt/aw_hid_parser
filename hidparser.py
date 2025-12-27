@@ -1,5 +1,3 @@
-#!/bin/python
-
 from construct import (
     Struct,
     Int8ub,
